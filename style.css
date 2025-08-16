@@ -1,0 +1,197 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+}
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #4CAF50;
+    color: white;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #333;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+nav a:hover {
+    background-color: #575757;
+    border-radius: 5px;
+}
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+table, th, td {
+    border: 1px solid #333;
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+tbody tr:nth-child(even) {
+    background-color: #ddd;
+}
+form {
+    width: 300px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    background-color: white;
+}
+input, button {
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #333;
+}
+button {
+    cursor: pointer;
+}
+.theme-switch {
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height:20px;
+    margin-top: 10px;
+}
+.theme-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0; left: 0;
+    right: 0; bottom: 0;
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 34px;
+}
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 10px; width: 10px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+.theme-switch input:checked + .slider {
+    background-color: #4CAF50;
+}
+.theme-switch input:checked + .slider:before {
+    transform: translateX(26px);
+}
+body.dark {
+    background-color: #222;
+    color: #f0f0f0;
+}
+body.dark table {
+    border: 1px solid #f0f0f0;
+    background-color: #333;
+}
+body.dark th, body.dark td {
+    border: 1px solid #f0f0f0;
+    color: #f0f0f0;
+}
+body.dark tbody tr:nth-child(even) {
+    background-color: #444;  /* alternating row color */
+}
+body.dark tbody tr:nth-child(odd) {
+    background-color: #333;
+}
+body.dark nav {
+    background-color: #444;
+}
+body.dark nav a:hover {
+    background-color: #666;
+}
+body.dark Form{
+  background-color: #333;
+    border-color: #f0f0f0;
+    color: #f0f0f0;
+}
+button{
+      margin-top: 10px;
+      padding: 10px;
+      width: 100%;
+      border: none;
+      border-radius: 6px;
+      background: #43cea2;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.3s;
+}
+button:hover {
+      transform: scale(1.05);
+      background: #185a9d;
+}
+/* Contact Form Styling */
+#contactFormSection {
+    width: 90%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    background-color: white;
+}
+
+#contactFormSection h2 {
+    text-align: center;
+}
+
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#contactForm input,
+#contactForm textarea,
+#contactForm button {
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #333;
+}
+
+#contactForm button {
+    cursor: pointer;
+}
+
+/* Dark Mode */
+body.dark #contactFormSection {
+    background-color: #333;
+    border-color: #f0f0f0;
+    color: #f0f0f0;
+}
+
+body.dark #contactForm input,
+body.dark #contactForm textarea,
+body.dark form textarea,
+body.dark form input{
+    background-color: #444;
+    color: #f0f0f0;
+    border-color: #f0f0f0;
+}
+#imageSection{
+  text-align: center;
+}
+
